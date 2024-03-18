@@ -86,26 +86,57 @@ During the team session on Friday I was really happy with what I could show, but
 
 # 🗓️ Week 3
 
-> This week did not start well. During a football game I broke my right collarbone (sleutelbeen) and so working with 1 arm (which is also my "bad" arm) is annoying and slows down the project by at least 5X times haha. No in all crazyness, going to school is not really working since I have a lot of pain with movements and have to travel over 2.5 hrs each day, so working from home on the project it is!
+> This week did not start well. During a football game I broke my right collarbone (sleutelbeen) and so working with 1 arm (which is also my "bad" arm) is annoying and slows down the project by at least 5X times haha. No in all crazyness, going to school is not really working since I have a lot of pain with movements and also have to travel over 2.5 hrs each day, so working from home on the project it is!
 
-
+This week is a week where I visually want to make a lot of progress. I already have the "main" functionalities done so starting on the claw machine it self in _**step 1**_ and after that I want to create some "silly" stuff as Vasilis said in his lecture in the previous week
 
 
 ## ⚙️ Week planning
 |What day? | What is done that day?|
 |----------|-----------|
-|Monday 04/03 | <ul><li>Guest lecture from Nils</li><li>Workshop: Vormpjes maken</li><li>Workhop: filters & masks</li><li>Working on the project</li></ul> |
-|Tuesday 05/03 | <ul><li>Guest lecture from Vasilis</li><li>Working on the project</li></ul> |
-|Friday 08/03 | <ul><li>Team session with Sanne</li></ul> |
+|Monday 11/03 | <ul><li>Fixing the clamp() method with the codepen from sanne</li><li>Working on small design stuff</li></ul> |
+|Tuesday 12/03 | <ul><li>Cleaning up some code</li><li>fixing the buttons for looking around the claw machine</li></ul> |
+|Thursday 14/03 | <ul><li>creating the claw</li></ul> |
 
 
 ## 🖊️ All small tests with codepen
-* [3D box with animation play state](https://codepen.io/Kboere/pen/QWPbjPw)
-* [3D test box from Amit sheen](https://codepen.io/amit_sheen/pen/OJZPLXy)
-* [3D box own variant with edits and tweeks](https://codepen.io/Kboere/pen/oNOXWPb)
+* [Better method to have a object inside a container than clamp() method](https://codepen.io/Kboere/pen/vYMKVga)
 
 ## ✅ What worked the best or went well this week?
+This week was a bit of a though one. Having to work with an arm I usually use for secundaire stuff was pretty hard but I think that i can be pretty proud on how the appearance of my project has changed in a week. I also learned (Sanne showed is this during the team session) that drawing specific things you want to make really helps with coding. Look at the example beneath:
+
+### Making the Claw in the clawmachine
+| Overall sketch | -> Step 1 | -> Step 2 |
+|-------|-------|-------|
+| <img height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/dc46c4f6-5aff-4400-862e-489346a51232">| <img height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/b7786d76-d671-4303-9bfd-5e14e11f7e4b"> | <img height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/247781da-b03e-4ba0-a09d-1f546fac0e63"> |
+
+By Visualizing the certain parts I need, I can code the claw in a much faster time. So for example with the sketches I made, I knew how I wanted to code to look like:
+```HTML
+<section>
+ <div> /* top of claw */
+  <span></span> //front side
+  <span></span> //right side
+  <span></span> //back side
+  <span></span> //left side
+ </div>
+ <div> /* rope that is being scaled up and down when "GET" buttons is pressed */
+   <span></span> //rope
+ </div>
+</section>
+
+etc.
+```
+
 ### **Things I have learned this week:**
+- sketching helps with coding
+- even with 1 arm you can make beautiful things
 
 ## 👨🏻‍🔧 Adjustments/fixes and Feedback?
+Because I did not go to school I have not received any feedback or tips but do have some fixes to do.
+
 ### Fixes for next week
+- Completing the "shell" of the claw machine
+- adding coin and animation of coin inert
+- party mode must be completed as well with a disco ball
+- adding items inside the claw machine
+- "GET" buttons must only be clickable 1 time
