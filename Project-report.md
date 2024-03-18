@@ -25,7 +25,7 @@ I have chosen to pick idea 3 because I think it has a more **_WOW_** effect to m
 
 
 ## 🖊️ All small tests with codepen
-* [3D box with buttons (Help from sanne)](https://codepen.io/Kboere/pen/wvZvbMP)
+* [2D box with buttons to control (Help from sanne)](https://codepen.io/Kboere/pen/NWmGWOJ)
 
 ## ✅ What worked the best or went well this week?
 In this first week I think I had a bit of a slow start but at the end of the week I did had something to show. I was a bit slowed down by my thought process because I didn't knew where to start. Eventually started with something small like the little "Party switch" this for me was a small succes and on Friday I got some even better inspiration from Sanne. After the team session we had i knew exactly what to do which was a nice idea to think.
