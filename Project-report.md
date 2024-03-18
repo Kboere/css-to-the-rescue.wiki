@@ -64,19 +64,21 @@ In week 2 I began to get a feeling of what the end result is going to look like 
 * [3D box own variant with edits and tweeks](https://codepen.io/Kboere/pen/oNOXWPb)
 
 ## ✅ What worked the best or went well this week?
-In this first week I think I had a bit of a slow start but at the end of the week I did had something to show. I was a bit slowed down by my thought process because I didn't knew where to start. Eventually started with something small like the little "Party switch" this for me was a small succes and on Friday I got some even better inspiration from Sanne. After the team session we had i knew exactly what to do which was a nice idea to think.
+On Monday we had a lot of workshops so working on the project that day was a bit hard. But these workshops gave a lot of inspiration that I can use for my project. The workshops I had signed into with Sanne where especially very helpful since I need to create a 3D claw machine and making shapes instead of using images is way nicer and also cool to learn.
+
+What helped me get further in this project was definitely searching for other 3D work to understand how you can do this with CSS. Codepen has a lot of users who make incredible stuff so that where I have learned the most from I think.
 
 ### **Things I have learned this week:**
-- Just code, and figure it out later
-- Sketch it when you don't know how it must look like
-- Teachers are there for help
+- 3D perspective is cool
+- test test and test
+- Chat GPT is useless when something creative must be made
 
 ## 👨🏻‍🔧 Adjustments/fixes and Feedback?
-For this week I don't have a lot of fixes to do or adjustments to make, but did have some nice feedback which I can use as inspiration for the project.
+During the team session on Friday I was really happy with what I could show, but knew that there where some things that aren't optimized. Joppe, a student in the class also wanted something with a claw machine and noticed that when clicking left even if the claw is on it's "home base" it still invisibly, animates to the let which it is not supposed to do. Sanne therefore made a codpen for him which was also helpful for me.
 
-- Enable sound?
-  - use `<audio autoplay></audio>` & with CSS Display none and block
-- Testing with codepens
-  - make small tests, then apply to project
-  - Look at `animation-play-state: running; /* or paused */` for controlling buttons with an object
+### Fixes for next week
+- fix clamp() method with "codepen for Joppe"
+- Start building the claw machine
+- functionality first then appearance
+  - just make the claw first and then in 3D
 
