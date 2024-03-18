@@ -19,13 +19,14 @@ Its the first week of this project so starting today (26 feb.) we got an introdu
 | **Idea 1** is supposed to be a DJ booth that has buttons for a light show, steam-machine and many more stuff | **Idea 2** is a Seaport which has containers and you are supposed to stack them on top of each other | **Idea 3** is a claw machine that has a party mode |
 
 ## 👨🏻‍🎨 Chosen idea
+I have chosen to pick idea 3 because I think it has a more **_WOW_** effect to me if I can build this. And I also think that if i can make this in 3D it is even more impressive.
 
 <img width="auto" height="350" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/481a9d23-751c-4ac0-a64b-ad8acd4749c7">
 
 
 ## 🖊️ All small tests with codepen
-* test1
-* test2
+* [3D box with object inside ](https://codepen.io/Kboere/pen/QWPbjPw)
+* [3D box with buttons (Help from sanne)](https://codepen.io/Kboere/pen/wvZvbMP)
 
 ## ✅ What worked the best or went well this week?
 
