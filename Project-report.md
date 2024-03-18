@@ -13,9 +13,9 @@ Its the first week of this project so starting today (26 feb.) we got an introdu
 |Friday 01/03 | <ul><li>Starting on buttons in a codepen</li><li>Team session with Sanne</li></ul> |
 
 ## 👨🏻‍🎨 All sketched ideas
-| Idea 1| Idea 2 | idea 3 |
+| Idea 1| Idea 2 | Idea 3 |
 |-------|-------|-------|
-| <img width="300" height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/40331d2f-08c0-43b8-922d-6caa21434756">| <img width="300" height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/867fbe82-82fb-4311-b8bd-363963d8ea56"> | <img width="300" height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/481a9d23-751c-4ac0-a64b-ad8acd4749c7"> |
+| <img height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/40331d2f-08c0-43b8-922d-6caa21434756">| <img height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/867fbe82-82fb-4311-b8bd-363963d8ea56"> | <img height="150" style="object-fit: cover;" src="https://github.com/Kboere/css-to-the-rescue/assets/112857604/481a9d23-751c-4ac0-a64b-ad8acd4749c7"> |
 | **Idea 1** is supposed to be a DJ booth that has buttons for a light show, steam-machine and many more stuff | **Idea 2** is a Seaport which has containers and you are supposed to stack them on top of each other | **Idea 3** is a claw machine that has a party mode |
 
 ## 👨🏻‍🎨 Chosen idea
@@ -47,15 +47,15 @@ For this week I don't have a lot of fixes to do or adjustments to make, but did 
 ***
 
 # 🗓️ Week 2
-
+In week 2 I began to get a feeling of what the end result is going to look like (See codepen 3 in "All small tests with codepen"). But before I was there I had some help from Sanne en did lots of research and came with some great codepens of others who have helped me to get where I am now. I am really proud of myself this week for the steps that I have made and thing that I have learned. for example, I have never worked with CSS and 3D perspective, the clamp() method (which has its problem in my case) and in general the creativity you can experience with CSS, almost nothing is impossible. Never the less, I'm starting to understand why CSS is sometimes better for certain things than JS.
 
 
 ## ⚙️ Week planning
 |What day? | What is done that day?|
 |----------|-----------|
-|Monday 26/02 | <ul><li>Had an Intro to CSS</li><li>Working with a group on presentation of chosen subject</li><li>Sketching ideas</li></ul> |
-|Tuesday 27/02 | <ul><li>Presented our CSS Subject</li><li>Started on the project</li></ul> |
-|Friday 01/03 | <ul><li>Starting on buttons in a codepen</li><li>Team session with Sanne</li></ul> |
+|Monday 04/03 | <ul><li>Guest lecture from Nils</li><li>Workshop: Vormpjes maken</li><li>Workhop: filters & masks</li><li>Working on the project</li></ul> |
+|Tuesday 05/03 | <ul><li>Guest lecture from Vasilis</li><li>Working on the project</li></ul> |
+|Friday 08/03 | <ul><li>Team session with Sanne</li></ul> |
 
 
 ## 🖊️ All small tests with codepen
