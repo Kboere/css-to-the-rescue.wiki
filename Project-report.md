@@ -101,6 +101,7 @@ This week is a week where I visually want to make a lot of progress. I already h
 
 ## 🖊️ All small tests with codepen
 * [Better method to have a object inside a container than clamp() method](https://codepen.io/Kboere/pen/vYMKVga)
+* [End result of week 3](https://codepen.io/Kboere/pen/zYXNqOg)
 
 ## ✅ What worked the best or went well this week?
 This week was a bit of a though one. Having to work with an arm I usually use for secundaire stuff was pretty hard but I think that i can be pretty proud on how the appearance of my project has changed in a week. I also learned (Sanne showed is this during the team session) that drawing specific things you want to make really helps with coding. Look at the example beneath:
