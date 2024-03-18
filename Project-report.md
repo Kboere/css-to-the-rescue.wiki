@@ -49,6 +49,7 @@ For this week I don't have a lot of fixes to do or adjustments to make, but did 
 # 🗓️ Week 2
 
 
+
 ## ⚙️ Week planning
 |What day? | What is done that day?|
 |----------|-----------|
@@ -59,7 +60,7 @@ For this week I don't have a lot of fixes to do or adjustments to make, but did 
 
 ## 🖊️ All small tests with codepen
 * [3D box with animation play state](https://codepen.io/Kboere/pen/QWPbjPw)
-* [3D test box from amit sheen](https://codepen.io/amit_sheen/pen/OJZPLXy)
+* [3D test box from Amit sheen](https://codepen.io/amit_sheen/pen/OJZPLXy)
 * [3D box own variant with edits and tweeks](https://codepen.io/Kboere/pen/oNOXWPb)
 
 ## ✅ What worked the best or went well this week?
