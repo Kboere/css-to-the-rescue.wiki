@@ -25,9 +25,24 @@ I have chosen to pick idea 3 because I think it has a more **_WOW_** effect to m
 
 
 ## 🖊️ All small tests with codepen
-* [3D box with object inside ](https://codepen.io/Kboere/pen/QWPbjPw)
 * [3D box with buttons (Help from sanne)](https://codepen.io/Kboere/pen/wvZvbMP)
 
 ## ✅ What worked the best or went well this week?
+In this first week I think I had a bit of a slow start but at the end of the week I did had something to show. I was a bit slowed down by my thought process because I didn't knew where to start. Eventually started with something small like the little "Party switch" this for me was a small succes and on Friday I got some even better inspiration from Sanne. After the team session we had i knew exactly what to do which was a nice idea to think.
 
-## 👨🏻‍🔧 Adjusments/fixes and Feedback?
+### **Things I have learned this week:**
+- Just code, and figure it out later
+- Sketch it when you don't know how it must look like
+- Teachers are there for help
+
+## 👨🏻‍🔧 Adjustments/fixes and Feedback?
+For this week I don't have a lot of fixes to do or adjustments to make, but did have some nice feedback which I can use as inspiration for the project.
+
+- Enable sound?
+  - use `<audio autoplay></audio>` & with CSS Display none and block
+- Testing with codepens
+  - make small tests, then apply to project
+  - Look at `animation-play-state: running; /* or paused */` for controlling buttons with an object
+
+
+
