@@ -82,3 +82,30 @@ During the team session on Friday I was really happy with what I could show, but
 - functionality first then appearance
   - just make the claw first and then in 3D
 
+***
+
+# 🗓️ Week 3
+
+> This week did not start well. During a football game I broke my right collarbone (sleutelbeen) and so working with 1 arm (which is also my "bad" arm) is annoying and slows down the project by at least 5X times haha. No in all crazyness, going to school is not really working since I have a lot of pain with movements and have to travel over 2.5 hrs each day, so working from home on the project it is!
+
+
+
+
+## ⚙️ Week planning
+|What day? | What is done that day?|
+|----------|-----------|
+|Monday 04/03 | <ul><li>Guest lecture from Nils</li><li>Workshop: Vormpjes maken</li><li>Workhop: filters & masks</li><li>Working on the project</li></ul> |
+|Tuesday 05/03 | <ul><li>Guest lecture from Vasilis</li><li>Working on the project</li></ul> |
+|Friday 08/03 | <ul><li>Team session with Sanne</li></ul> |
+
+
+## 🖊️ All small tests with codepen
+* [3D box with animation play state](https://codepen.io/Kboere/pen/QWPbjPw)
+* [3D test box from Amit sheen](https://codepen.io/amit_sheen/pen/OJZPLXy)
+* [3D box own variant with edits and tweeks](https://codepen.io/Kboere/pen/oNOXWPb)
+
+## ✅ What worked the best or went well this week?
+### **Things I have learned this week:**
+
+## 👨🏻‍🔧 Adjustments/fixes and Feedback?
+### Fixes for next week
